@@ -8,6 +8,9 @@ import { technologies } from "../constants";
 //canvas mei hai balls ka structure
 
 //to add technology add icon photo in assests file fir add directory to ASSESTS ki index.js file fir CONSTANTS ki index.js mei add kro 
+
+
+
 const Tech = () => {
   return (
     <div className='flex flex-row flex-wrap justify-center gap-10'>

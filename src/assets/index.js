@@ -1,8 +1,8 @@
 import logo from "./rlogo.png";
 import backend from "./backend.png";
-import creator from "./creator.png";
-import mobile from "./mobile.png";
-import web from "./web.png";
+import creator from "./creator.jpg";
+import mobile from "./mobile.jpg";
+import web from "./web.webp";
 import github from "./github.png";
 import deploy from "./deploy.png";
 import menu from "./menu.svg";
@@ -36,7 +36,18 @@ import myntraShe from "./myntraShe.png";
 import mickey from "./mickey.png";
 import bubble from "./bubble.png";
 
+import yt from "./youtube.png";
+import radhika from "./radhika.jpg";
+import vasu from  "./vasudev.jpg";
+import person from "./person.jpg";
+import pranav from "./pranav.jpg";
+
 export {
+  vasu,
+  radhika,
+  person,
+  pranav,
+  yt,
   logo,
   backend,
   creator,

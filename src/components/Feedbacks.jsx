@@ -17,12 +17,12 @@ const FeedbackCard = ({
 }) => (
   <motion.div
     variants={fadeIn("", "spring", index * 0.5, 0.75)}
-    className='bg-black-200 p-10 rounded-3xl w-full xs:w-[320px]'
+    className='bg-black-200 p-10 rounded-lg w-full '
   >
-    <p className='text-white font-black text-[48px]'>"</p>
+    <p className='text-white font-black text-[28px]'>"</p>
 
-    <div className='mt-1'>
-      <p className='text-white tracking-wider text-[18px]'>{testimonial}</p>
+    <div className='-mt-2'>
+      <p className='text-white tracking-wider text-[14px]'>{testimonial}</p>
 
       <div className='mt-7 flex justify-between items-center gap-1'>
         <div className='flex-1 flex flex-col'>
@@ -34,11 +34,11 @@ const FeedbackCard = ({
           </p>
         </div>
 
-        {/* <img
+        <img
           src={image}
           alt={`feedback_by-${name}`}
           className='w-10 h-10 rounded-full object-cover'
-        /> */}
+        />
       </div>
     </div>
   </motion.div>
@@ -55,7 +55,7 @@ const Feedbacks = () => {
           <h2 className={styles.sectionHeadText}>Testimonials.</h2>
         </motion.div>
       </div>
-      <div className={`-mt-20 pb-14 ${styles.paddingX} flex gap-7 overflow-x-auto`}>  {/*NO flex-wrap, overflow-x-auto for scrolling if more cards added  */}
+      <div className={`-mt-20 pb-14 ${styles.paddingX} flex flex-col gap-7 `}>  {/*NO flex-wrap, overflow-x-auto for scrolling if more cards added  */}
         {testimonials.map((testimonial, index) => (
           <FeedbackCard key={testimonial.name} index={index} {...testimonial} />
         ))}
@@ -63,5 +63,5 @@ const Feedbacks = () => {
     </div>
   );
 };
-
+// export default Feedbacks;
 export default SectionWrapper(Feedbacks, "");

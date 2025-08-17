@@ -1,6 +1,6 @@
 //har Each folder ka js extension ki file bnegi. usme import export hogaa har each cheez
-import { BrowserRouter } from "react-router-dom";
-import { About, Contact, Feedbacks, Hero, Navbar, Tech, Works, StarsCanvas } from "./components"; //, Experience
+import { BrowserRouter } from "react-router-dom"; 
+import { About, Contact, Feedbacks, Hero, Navbar,StarsCanvas,Works,  Youtube } from "./components"; //, Experience
 
 const App = () => {
   return (
@@ -11,8 +11,9 @@ const App = () => {
           <Hero />
         </div>
         <About />
+        <Youtube />
         {/* <Experience /> */}
-        <Tech />
+        {/* <Tech /> */}
         <Works />
         <Feedbacks />
         <div className='relative z-0'>
